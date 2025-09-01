@@ -1,0 +1,5 @@
+C:\Users\FlareesPC\Desktop\CalculateLetterGrade.exe
+C:\Users\FlareesPC\Desktop\CalculateLetterGrade.dll
+C:\Users\FlareesPC\Desktop\CalculateLetterGrade.deps.json
+C:\Users\FlareesPC\Desktop\CalculateLetterGrade.runtimeconfig.json
+C:\Users\FlareesPC\Desktop\CalculateLetterGrade.pdb
